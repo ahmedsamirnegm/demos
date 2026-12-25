@@ -130,7 +130,9 @@
   .demo{background:rgba(255,255,255,.07);border-radius:999px;padding:.15rem .6rem;font-weight:700}
 
   .mobile-cta{position:fixed;inset-inline:0;bottom:0;z-index:45;padding:10px 14px calc(10px + env(safe-area-inset-bottom));
-    background:linear-gradient(180deg,rgba(12,13,14,0),rgba(12,13,14,.96) 45%);display:block}
+    background:linear-gradient(180deg,rgba(12,13,14,0),rgba(12,13,14,.96) 45%);display:block;
+    transform:translateY(115%);transition:transform .32s ease}
+  .mobile-cta.show{transform:none}
   .mobile-cta .btn{width:100%}
   body{padding-bottom:74px}
 
@@ -350,6 +352,17 @@
     el.href = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(el.dataset.wa);
     el.target = '_blank';
   });
+
+  // show the sticky bar only after the hero is out of view
+  const mcta = document.querySelector('.mobile-cta');
+  const heroEl = document.querySelector('.hero');
+  if (mcta && heroEl && 'IntersectionObserver' in window) {
+    new IntersectionObserver(([e]) => {
+      mcta.classList.toggle('show', !e.isIntersecting);
+    }, {threshold: 0.15}).observe(heroEl);
+  } else if (mcta) {
+    mcta.classList.add('show');
+  }
 </script>
 </body>
 </html>
