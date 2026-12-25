@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>نماذج صفحات جاهزة للمحلات</title>
+<meta name="description" content="أربع نماذج صفحات ويب جاهزة: كتالوج ملابس، حجز كوافير، معرض ورشة، ودعوة فرح.">
+<meta name="theme-color" content="#0e0e10">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#0e0e10;--card:#17171a;--line:rgba(255,255,255,.09);--ink:#f2eee7;--muted:#a09a90;--gold:#d3a44a}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:"Tajawal",system-ui,Tahoma,sans-serif;line-height:1.7}
+  img{display:block;max-width:100%}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1000px;margin:0 auto;padding:40px 18px 50px}
+  .kick{font-size:.68rem;letter-spacing:.3em;font-weight:800;color:var(--gold)}
+  h1{font-size:clamp(1.7rem,6vw,2.6rem);line-height:1.25;margin:.5rem 0 .5rem;font-weight:800}
+  .lead{color:var(--muted);font-size:.95rem;margin:0 0 26px;max-width:46ch}
+  .grid{display:grid;gap:14px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;
+    display:flex;flex-direction:column;transition:transform .2s,border-color .2s}
+  .card:hover{transform:translateY(-2px);border-color:rgba(211,164,74,.4)}
+  .card .ph{aspect-ratio:16/10;overflow:hidden;background:#000}
+  .card img{width:100%;height:100%;object-fit:cover}
+  .card .tx{padding:13px 15px 15px}
+  .card b{display:block;font-size:1rem;font-weight:800}
+  .card span{font-size:.82rem;color:var(--muted)}
+  .go{margin-top:9px;font-size:.8rem;font-weight:800;color:var(--gold)}
+  footer{margin-top:30px;padding-top:16px;border-top:1px solid var(--line);
+    display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:.75rem;color:#7f7a72}
+  @media(min-width:700px){.grid{grid-template-columns:1fr 1fr;gap:18px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="kick">نماذج</div>
+  <h1>صفحات ويب جاهزة للمحلات</h1>
+  <p class="lead">أربع صفحات كاملة، كل واحدة بتفتح على الموبايل الأول وبسرعة. دوس على أي واحدة تشوفها شغالة.</p>
+
+  <div class="grid">
+    <a class="card" href="atelier/">
+      <div class="ph"><img src="atelier/img/hero.webp" alt="كتالوج ملابس" width="1500" height="2250"></div>
+      <div class="tx"><b>كتالوج ملابس</b><span>صور وأسعار ومقاسات، والطلب على واتساب</span><div class="go">افتح الصفحة ←</div></div>
+    </a>
+    <a class="card" href="barber/">
+      <div class="ph"><img src="barber/img/hero.webp" alt="صفحة حجز كوافير" width="1500" height="2250"></div>
+      <div class="tx"><b>حجز كوافير</b><span>خدمات وأسعار ومواعيد متاحة، وتأكيد على واتساب</span><div class="go">افتح الصفحة ←</div></div>
+    </a>
+    <a class="card" href="workshop/">
+      <div class="ph"><img src="workshop/img/hero.webp" alt="معرض ورشة نجارة" width="1500" height="999"></div>
+      <div class="tx"><b>معرض ورشة</b><span>مشاريع قبل وبعد بمقارنة بالسحب، وطلب معاينة</span><div class="go">افتح الصفحة ←</div></div>
+    </a>
+    <a class="card" href="wedding/">
+      <div class="ph"><img src="wedding/img/hero.webp" alt="دعوة فرح رقمية" width="1500" height="2250"></div>
+      <div class="tx"><b>دعوة فرح</b><span>أسماء وتاريخ وعدّاد أيام ولوكيشن وتأكيد حضور</span><div class="go">افتح الصفحة ←</div></div>
+    </a>
+  </div>
+
+  <footer>
+    <span>نماذج توضيحية — الأسماء والأرقام تجريبية، والصور من Pexels (مجانية الاستخدام).</span>
+  </footer>
+</div>
+</body>
+</html>

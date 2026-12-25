@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>أتيليه نور — كتالوج الشتاء</title>
+<meta name="description" content="كتالوج أتيليه نور: قطع شتوية بأقمشة طبيعية، أسعار ومقاسات، والطلب مباشرة على واتساب.">
+<meta name="theme-color" content="#f7f3ec">
+<meta property="og:title" content="أتيليه نور — كتالوج الشتاء">
+<meta property="og:description" content="قطع مختارة من القطن والكتان والصوف. مقاسات من S لـ XXL والطلب على واتساب.">
+<meta property="og:image" content="img/hero.webp">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f7f3ec; --card:#fffdfa; --ink:#241f1a; --muted:#7d7369;
+    --accent:#b0613b; --accent-2:#8f4b2c; --line:rgba(36,31,26,.12);
+    --wa:#1f7a4d; --r:18px;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:"Almarai",system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;
+    line-height:1.7;-webkit-font-smoothing:antialiased}
+  img{display:block;max-width:100%}
+  a{color:inherit;text-decoration:none}
+  .wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 18px}
+
+  /* header */
+  header{position:sticky;top:0;z-index:40;background:rgba(247,243,236,.88);
+    backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid var(--line)}
+  .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;height:62px}
+  .brand{display:flex;align-items:center;gap:10px}
+  .mono{width:34px;height:34px;border-radius:10px;background:var(--ink);color:#f7f3ec;
+    display:grid;place-items:center;font-weight:800;font-size:17px;flex:0 0 auto}
+  .brand b{font-size:1.05rem;font-weight:800;letter-spacing:.2px}
+  .brand span{display:block;font-size:.62rem;letter-spacing:.34em;color:var(--muted);font-weight:700;margin-top:-4px}
+  .bar .btn{padding:.55rem .95rem;font-size:.85rem}
+
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+    border-radius:999px;font-weight:700;border:1px solid transparent;cursor:pointer;
+    transition:transform .15s ease,background .2s ease,color .2s ease}
+  .btn:active{transform:scale(.97)}
+  .btn-wa{background:var(--wa);color:#fff;padding:.85rem 1.5rem;font-size:.95rem;
+    box-shadow:0 10px 22px -14px rgba(31,122,77,.9)}
+  .btn-ghost{background:transparent;color:var(--ink);border-color:rgba(36,31,26,.25);padding:.8rem 1.3rem;font-size:.92rem}
+  .btn-acc{background:var(--accent);color:#fff;padding:.85rem 1.5rem;font-size:.95rem}
+  .ico{width:17px;height:17px;flex:0 0 auto}
+
+  /* hero */
+  .hero{position:relative;min-height:min(88vh,720px);display:flex;align-items:flex-end;overflow:hidden}
+  .hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 32%}
+  .hero .veil{position:absolute;inset:0;
+    background:linear-gradient(180deg,rgba(247,243,236,.15) 0%,rgba(247,243,236,.35) 42%,rgba(247,243,236,.94) 78%,var(--bg) 100%)}
+  .hero .in{position:relative;padding:0 18px 34px;width:100%;max-width:1180px;margin:0 auto}
+  .kick{font-size:.72rem;font-weight:800;letter-spacing:.3em;color:var(--accent-2);margin-bottom:.5rem}
+  h1{font-size:clamp(1.9rem,7vw,3.4rem);line-height:1.22;margin:0 0 .6rem;font-weight:800;letter-spacing:-.4px}
+  .hero p{max-width:34ch;color:#4b433c;font-size:.98rem;margin:0 0 1.15rem}
+  .cta-row{display:flex;flex-wrap:wrap;gap:10px}
+
+  /* chips */
+  .chips{position:sticky;top:62px;z-index:35;background:rgba(247,243,236,.94);
+    backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+  .chips .row{display:flex;gap:8px;overflow-x:auto;padding:11px 18px;scrollbar-width:none}
+  .chips .row::-webkit-scrollbar{display:none}
+  .chip{flex:0 0 auto;border:1px solid rgba(36,31,26,.18);background:transparent;color:var(--ink);
+    border-radius:999px;padding:.42rem 1rem;font:inherit;font-size:.85rem;font-weight:700;cursor:pointer;white-space:nowrap}
+  .chip[aria-pressed="true"]{background:var(--ink);color:#f7f3ec;border-color:var(--ink)}
+
+  /* section head */
+  .sec{padding:34px 0 8px}
+  .sec-h{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;margin-bottom:16px}
+  .sec-h h2{font-size:1.28rem;margin:0;font-weight:800}
+  .sec-h p{margin:2px 0 0;color:var(--muted);font-size:.86rem}
+  .count{font-size:.8rem;color:var(--muted);white-space:nowrap}
+
+  /* grid */
+  .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+  .card{background:var(--card);border-radius:var(--r);overflow:hidden;border:1px solid var(--line);
+    display:flex;flex-direction:column;box-shadow:0 14px 30px -26px rgba(36,31,26,.55)}
+  .ph{position:relative;aspect-ratio:4/5;overflow:hidden;background:#e9e2d7}
+  .ph img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+  .card:hover .ph img{transform:scale(1.035)}
+  .tag{position:absolute;top:10px;inset-inline-start:10px;background:rgba(36,31,26,.86);color:#fff;
+    font-size:.66rem;font-weight:700;padding:.22rem .55rem;border-radius:6px;letter-spacing:.02em}
+  .tag.new{background:var(--accent)}
+  .body{padding:11px 12px 13px;display:flex;flex-direction:column;gap:8px;flex:1}
+  .nm{font-size:.92rem;font-weight:700;line-height:1.45}
+  .pr{font-size:1rem;font-weight:800;color:var(--accent-2)}
+  .pr s{color:var(--muted);font-weight:400;font-size:.8rem;margin-inline-start:.35rem}
+  .sizes{display:flex;flex-wrap:wrap;gap:5px}
+  .sz{border:1px solid rgba(36,31,26,.2);background:#fff;color:#3a332c;border-radius:8px;
+    font:inherit;font-size:.72rem;font-weight:700;padding:.16rem .5rem;cursor:pointer;min-width:30px}
+  .sz[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+  .ord{margin-top:auto;display:flex;align-items:center;justify-content:center;gap:.4rem;
+    background:#f0ece3;color:var(--ink);border:1px solid var(--line);border-radius:11px;
+    padding:.55rem .6rem;font:inherit;font-size:.82rem;font-weight:800;cursor:pointer;text-decoration:none}
+  .ord:active{background:#e7e1d6}
+
+  /* value strip */
+  .values{margin:36px 0 0;background:var(--ink);color:#f4efe6;border-radius:24px;padding:26px 20px}
+  .values h3{margin:0 0 16px;font-size:1.1rem;font-weight:800}
+  .vgrid{display:grid;gap:16px}
+  .v{display:flex;gap:11px;align-items:flex-start}
+  .v i{flex:0 0 auto;width:30px;height:30px;border-radius:9px;background:rgba(247,243,236,.12);
+    display:grid;place-items:center;color:#f0c07a;font-style:normal;font-size:.9rem}
+  .v b{display:block;font-size:.92rem;margin-bottom:1px}
+  .v span{font-size:.82rem;color:#c7bdb0;line-height:1.6}
+
+  /* about */
+  .about{margin:36px 0 0;display:grid;gap:16px;align-items:center}
+  .about .pic{border-radius:20px;overflow:hidden;aspect-ratio:4/3}
+  .about .pic img{width:100%;height:100%;object-fit:cover}
+  .about h3{margin:0 0 .5rem;font-size:1.15rem;font-weight:800}
+  .about p{margin:0 0 .8rem;color:#4b433c;font-size:.92rem}
+  .about ul{margin:0;padding-inline-start:1.1rem;color:#4b433c;font-size:.9rem}
+  .about li{margin-bottom:.3rem}
+
+  /* footer */
+  footer{margin-top:42px;background:var(--ink);color:#efe9df;padding:30px 0 26px}
+  footer .cols{display:grid;gap:20px}
+  footer b{font-size:1rem;font-weight:800}
+  footer .mut{color:#b6ac9f;font-size:.84rem;line-height:1.9}
+  footer a.link{color:#f0c07a;font-weight:700}
+  .foot-cta{display:flex;flex-direction:column;gap:9px}
+  .foot-bot{margin-top:22px;padding-top:14px;border-top:1px solid rgba(247,243,236,.14);
+    display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;align-items:center;
+    font-size:.74rem;color:#9c9285}
+  .demo{background:rgba(247,243,236,.1);border-radius:999px;padding:.15rem .6rem;font-weight:700}
+
+  @media (min-width:720px){
+    .grid{grid-template-columns:repeat(3,1fr);gap:18px}
+    .values{padding:32px 30px}
+    .vgrid{grid-template-columns:repeat(3,1fr);gap:22px}
+    .about{grid-template-columns:1.05fr 1fr;gap:28px;margin-top:44px}
+    footer .cols{grid-template-columns:1.2fr 1fr 1fr;gap:30px}
+    .hero .in{padding-bottom:54px}
+    .sec{padding:44px 0 10px}
+  }
+  @media (min-width:1024px){
+    .grid{grid-template-columns:repeat(4,1fr)}
+    .hero{min-height:640px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <div class="brand">
+      <div class="mono">ن</div>
+      <div>
+        <b>أتيليه نور</b>
+        <span>ATELIER NOUR</span>
+      </div>
+    </div>
+    <a class="btn btn-ghost" href="#catalog">الكتالوج</a>
+  </div>
+</header>
+
+<section class="hero">
+  <img src="img/hero.webp" alt="معاطف بيج معلّقة على ستاند في الأتيليه" width="1500" height="2250" fetchpriority="high">
+  <div class="veil"></div>
+  <div class="in">
+    <div class="kick">مجموعة الشتاء</div>
+    <h1>قطع هادية تعيش معاك سنين</h1>
+    <p>صوف وكتان وقطن طبيعي، مقاسات من S لـ XXL، وتفصيل على المقاس لو محتاج.</p>
+    <div class="cta-row">
+      <a class="btn btn-wa" data-wa="أهلاً، شوفت الكتالوج وعايز أستفسر عن المتاح" href="#">
+        <svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.2-1.7-.8-2-.9-.3-.1-.5-.2-.7.1-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.5-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.2-.7-1.6-.9-2.2-.2-.5-.4-.5-.6-.5h-.5c-.2 0-.5.1-.7.4-.3.3-1 .9-1 2.3 0 1.4 1 2.7 1.1 2.9.1.2 1.9 3 4.7 4.1 2.3.9 2.8.8 3.3.7.5-.1 1.6-.7 1.8-1.3.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3z"/><path d="M12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.4 1.3 4.9L2 22l5.3-1.3c1.4.8 3 1.2 4.7 1.2 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3.1.8.8-3-.2-.3C4.2 15 3.8 13.5 3.8 12 3.8 7.5 7.5 3.8 12 3.8S20.2 7.5 20.2 12 16.5 20.2 12 20.2z"/></svg>
+        اطلب على واتساب
+      </a>
+      <a class="btn btn-ghost" href="#catalog">شوف القطع</a>
+    </div>
+  </div>
+</section>
+
+<nav class="chips" aria-label="أقسام الكتالوج">
+  <div class="row">
+    <button class="chip" data-f="all" aria-pressed="true">الكل</button>
+    <button class="chip" data-f="outer" aria-pressed="false">معاطف وجاكيتات</button>
+    <button class="chip" data-f="shirt" aria-pressed="false">قمصان</button>
+    <button class="chip" data-f="tee" aria-pressed="false">تيشيرتات</button>
+  </div>
+</nav>
+
+<main class="wrap">
+  <section class="sec" id="catalog">
+    <div class="sec-h">
+      <div>
+        <h2>الكتالوج</h2>
+        <p>اختار المقاس وشوف السعر، والطلب يوصلك على واتساب في نفس اللحظة.</p>
+      </div>
+      <div class="count" id="count">6 قطع</div>
+    </div>
+
+    <div class="grid" id="grid">
+
+      <article class="card" data-cat="outer">
+        <div class="ph"><img src="img/p1.webp" alt="بالطو صوف بيج طويل" width="760" height="1140" loading="lazy"><span class="tag">الأكثر طلباً</span></div>
+        <div class="body">
+          <div class="nm">بالطو صوف بيج</div>
+          <div class="pr">1,850 ج.م</div>
+          <div class="sizes" data-sizes="S M L XL"></div>
+          <a class="ord" data-wa="أهلاً، عايز أطلب: بالطو صوف بيج — المقاس" href="#">اطلب على واتساب</a>
+        </div>
+      </article>
+
+      <article class="card" data-cat="outer">
+        <div class="ph"><img src="img/p2.webp" alt="جاكيت دنيم غامق" width="760" height="504" loading="lazy"><span class="tag new">جديد</span></div>
+        <div class="body">
+          <div class="nm">جاكيت دنيم غامق</div>
+          <div class="pr">1,150 ج.م <s>1,390</s></div>
+          <div class="sizes" data-sizes="M L XL"></div>
+          <a class="ord" data-wa="أهلاً، عايز أطلب: جاكيت دنيم غامق — المقاس" href="#">اطلب على واتساب</a>
+        </div>
+      </article>
+
+      <article class="card" data-cat="shirt">
+        <div class="ph"><img src="img/p3.webp" alt="قميص كتان أبيض على علاقة خشب" width="760" height="1140" loading="lazy"></div>
+        <div class="body">
+          <div class="nm">قميص كتان أبيض</div>
+          <div class="pr">690 ج.م</div>
+          <div class="sizes" data-sizes="S M L XL"></div>
+          <a class="ord" data-wa="أهلاً، عايز أطلب: قميص كتان أبيض — المقاس" href="#">اطلب على واتساب</a>
+        </div>
+      </article>
+
+      <article class="card" data-cat="tee">
+        <div class="ph"><img src="img/p4.webp" alt="تيشيرت قطن وردي معلّق على ستاند" width="760" height="1140" loading="lazy"><span class="tag">آخر قطعة</span></div>
+        <div class="body">
+          <div class="nm">تيشيرت قطن وردي</div>
+          <div class="pr">350 ج.م</div>
+          <div class="sizes" data-sizes="S M L"></div>
+          <a class="ord" data-wa="أهلاً، عايز أطلب: تيشيرت قطن وردي — المقاس" href="#">اطلب على واتساب</a>
+        </div>
+      </article>
+
+      <article class="card" data-cat="shirt">
+        <div class="ph"><img src="img/p5.webp" alt="قميص شيفون مشمشي في الدولاب" width="760" height="507" loading="lazy"></div>
+        <div class="body">
+          <div class="nm">قميص شيفون مشمشي</div>
+          <div class="pr">620 ج.م</div>
+          <div class="sizes" data-sizes="M L XL"></div>
+          <a class="ord" data-wa="أهلاً، عايز أطلب: قميص شيفون مشمشي — المقاس" href="#">اطلب على واتساب</a>
+        </div>
+      </article>
+
+      <article class="card" data-cat="shirt">
+        <div class="ph"><img src="img/p6.webp" alt="قميص كتان بيج على علاقة" width="760" height="1140" loading="lazy"></div>
+        <div class="body">
+          <div class="nm">قميص كتان بيج</div>
+          <div class="pr">720 ج.م</div>
+          <div class="sizes" data-sizes="M L XL XXL"></div>
+          <a class="ord" data-wa="أهلاً، عايز أطلب: قميص كتان بيج — المقاس" href="#">اطلب على واتساب</a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="values">
+    <h3>ليه تطلب من أتيليه نور</h3>
+    <div class="vgrid">
+      <div class="v"><i>✓</i><div><b>استبدال 14 يوم</b><span>المقاس مش مظبوط؟ نستبدله من غير أسئلة.</span></div></div>
+      <div class="v"><i>✓</i><div><b>دفع عند الاستلام</b><span>تشوف القطعة قبل ما تدفع، في كل المحافظات.</span></div></div>
+      <div class="v"><i>✓</i><div><b>أقمشة طبيعية</b><span>قطن وكتان وصوف، مش بوليستر مضغوط.</span></div></div>
+    </div>
+  </section>
+
+  <section class="about">
+    <div class="pic"><img src="img/about.webp" alt="علاقات خشب وقمصان مرتبة داخل الأتيليه" width="900" height="1200" loading="lazy"></div>
+    <div>
+      <h3>الأتيليه مش مجرد صفحة</h3>
+      <p>بنختار القطعة، نقيسها، ونصوّرها بنفسنا قبل ما تنزل الكتالوج. اللي مكتوب عنها متوفر فعلًا في المخزن.</p>
+      <ul>
+        <li>المقاسات مكتوبة لكل قطعة على حدة.</li>
+        <li>لو محتاج مقاس مش موجود، بنفصّله لك.</li>
+        <li>الشحن 3–5 أيام عمل للقاهرة والجيزة، و5–7 للمحافظات.</li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <b>أتيليه نور</b>
+        <div class="mut">شارع الجمهورية، المنصورة<br>السبت – الخميس · 11 ص – 9 م<br>الجمعة · 2 م – 9 م</div>
+      </div>
+      <div>
+        <b>الطلب</b>
+        <div class="mut">واتساب: <a class="link" href="#" data-wa="أهلاً، عايز أستفسر عن الكتالوج">010 0000 0000</a><br>أو ابعت المقاس والقطعة والاسم والعنوان في رسالة واحدة.</div>
+      </div>
+      <div class="foot-cta">
+        <b>جاهز تطلب؟</b>
+        <a class="btn btn-wa" data-wa="أهلاً، عايز أطلب من كتالوج أتيليه نور" href="#">افتح واتساب</a>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <span>© 2026 أتيليه نور — كل الحقوق محفوظة</span>
+      <span class="demo">نموذج توضيحي</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const WA = '201000000000';
+
+  function waLink(text){
+    return 'https://wa.me/' + WA + '?text=' + encodeURIComponent(text);
+  }
+
+  // size chips
+  document.querySelectorAll('.sizes').forEach(box => {
+    const sizes = box.dataset.sizes.split(' ');
+    const card = box.closest('.card');
+    const order = card.querySelector('.ord');
+    sizes.forEach((s, i) => {
+      const b = document.createElement('button');
+      b.className = 'sz';
+      b.type = 'button';
+      b.textContent = s;
+      b.setAttribute('aria-pressed', i === 0 ? 'true' : 'false');
+      b.addEventListener('click', () => {
+        box.querySelectorAll('.sz').forEach(x => x.setAttribute('aria-pressed', 'false'));
+        b.setAttribute('aria-pressed', 'true');
+        order.dataset.size = s;
+      });
+      box.appendChild(b);
+    });
+    order.dataset.size = sizes[0];
+  });
+
+  // whatsapp links
+  document.querySelectorAll('[data-wa]').forEach(el => {
+    el.addEventListener('click', e => {
+      e.preventDefault();
+      let msg = el.dataset.wa;
+      if (el.dataset.size) msg = msg + ' ' + el.dataset.size;
+      window.open(waLink(msg), '_blank', 'noopener');
+    });
+  });
+
+  // filters
+  const chips = document.querySelectorAll('.chip');
+  const cards = [...document.querySelectorAll('.card')];
+  const count = document.getElementById('count');
+  chips.forEach(c => c.addEventListener('click', () => {
+    chips.forEach(x => x.setAttribute('aria-pressed', 'false'));
+    c.setAttribute('aria-pressed', 'true');
+    const f = c.dataset.f;
+    let n = 0;
+    cards.forEach(card => {
+      const show = f === 'all' || card.dataset.cat === f;
+      card.style.display = show ? '' : 'none';
+      if (show) n++;
+    });
+    count.textContent = n === 1 ? 'قطعة واحدة' : n + ' قطع';
+  }));
+</script>
+</body>
+</html>

@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>كوافير الشرق — احجز ميعادك</title>
+<meta name="description" content="كوافير الشرق: خدمات وأسعار، مواعيد متاحة، واحجز في 10 ثواني على واتساب.">
+<meta name="theme-color" content="#0c0d0e">
+<meta property="og:title" content="كوافير الشرق — احجز ميعادك">
+<meta property="og:description" content="قص، لحية، تنظيف بشرة. اختار اليوم والميعاد وأكد على واتساب.">
+<meta property="og:image" content="img/hero.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0c0d0e; --panel:#141618; --panel-2:#191c1f; --line:rgba(255,255,255,.085);
+    --ink:#f3eee5; --muted:#a09a90; --brass:#d3a44a; --brass-2:#f0c886;
+    --ok:#2f9e6a; --wa:#1f7a4d; --r:18px;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:"Tajawal",system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;line-height:1.7}
+  img{display:block;max-width:100%}
+  a{color:inherit;text-decoration:none}
+  .wrap{width:100%;max-width:1120px;margin:0 auto;padding:0 18px}
+
+  header{position:sticky;top:0;z-index:40;background:rgba(12,13,14,.86);
+    backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+  .bar{display:flex;align-items:center;justify-content:space-between;height:62px;gap:12px}
+  .brand{display:flex;align-items:center;gap:10px}
+  .mark{width:36px;height:36px;border-radius:10px;border:1px solid rgba(211,164,74,.45);
+    display:grid;place-items:center;color:var(--brass);font-weight:800;font-size:17px;flex:0 0 auto}
+  .brand b{font-size:1.05rem;font-weight:800;display:block;line-height:1.2}
+  .brand span{font-size:.6rem;letter-spacing:.3em;color:var(--muted);font-weight:700}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.45rem;border-radius:999px;
+    font-weight:700;font-family:inherit;cursor:pointer;border:1px solid transparent;
+    transition:transform .15s ease,background .2s ease}
+  .btn:active{transform:scale(.97)}
+  .btn-brass{background:var(--brass);color:#1b1408;padding:.8rem 1.4rem;font-size:.92rem}
+  .btn-line{border-color:rgba(255,255,255,.22);color:var(--ink);background:transparent;padding:.72rem 1.2rem;font-size:.88rem}
+  .btn-wa{background:var(--wa);color:#fff;padding:.9rem 1.4rem;font-size:.95rem;width:100%;
+    box-shadow:0 12px 26px -16px rgba(31,122,77,.95)}
+  .ico{width:17px;height:17px}
+
+  /* hero */
+  .hero{position:relative;min-height:min(90vh,760px);display:flex;align-items:flex-end;overflow:hidden}
+  .hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+  .hero .veil{position:absolute;inset:0;background:
+    linear-gradient(180deg,rgba(12,13,14,.72) 0%,rgba(12,13,14,.30) 38%,rgba(12,13,14,.88) 76%,var(--bg) 100%)}
+  .hero .in{position:relative;padding:0 18px 30px;width:100%;max-width:1120px;margin:0 auto}
+  .kick{display:inline-flex;align-items:center;gap:.5rem;font-size:.7rem;font-weight:800;
+    letter-spacing:.26em;color:var(--brass-2);margin-bottom:.7rem}
+  .kick::before{content:'';width:26px;height:1px;background:var(--brass)}
+  h1{font-size:clamp(2rem,8vw,3.5rem);line-height:1.16;margin:0 0 .55rem;font-weight:800;letter-spacing:-.5px}
+  .hero p{max-width:32ch;color:#cfc8bc;font-size:.98rem;margin:0 0 1.1rem}
+  .cta-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+  .open-pill{display:inline-flex;align-items:center;gap:.4rem;font-size:.78rem;color:#b8f0d1;
+    background:rgba(47,158,106,.14);border:1px solid rgba(47,158,106,.35);border-radius:999px;padding:.32rem .8rem}
+  .dot{width:7px;height:7px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 3px rgba(47,158,106,.2)}
+
+  /* info strip */
+  .strip{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);
+    border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .strip div{background:var(--bg);padding:14px 18px}
+  .strip small{display:block;color:var(--muted);font-size:.68rem;letter-spacing:.14em;font-weight:700}
+  .strip b{font-size:.86rem;font-weight:700}
+
+  .sec{padding:38px 0 6px}
+  .sec-h{margin-bottom:16px}
+  .sec-h h2{font-size:1.3rem;margin:0;font-weight:800}
+  .sec-h p{margin:3px 0 0;color:var(--muted);font-size:.86rem}
+
+  /* services */
+  .svc{display:grid;gap:10px}
+  .s{display:flex;align-items:center;gap:12px;background:var(--panel);border:1px solid var(--line);
+    border-radius:14px;padding:13px 14px;cursor:pointer;transition:border-color .2s,background .2s;text-align:start;
+    font-family:inherit;color:inherit;width:100%}
+  .s[aria-pressed="true"]{border-color:rgba(211,164,74,.6);background:#1d1a12}
+  .s .nm{flex:1}
+  .s .nm b{display:block;font-size:.95rem;font-weight:700}
+  .s .nm span{font-size:.76rem;color:var(--muted)}
+  .s .pr{font-weight:800;color:var(--brass-2);font-size:.98rem;white-space:nowrap}
+  .s .tick{width:20px;height:20px;border-radius:50%;border:1px solid rgba(255,255,255,.22);flex:0 0 auto;
+    display:grid;place-items:center;font-size:.7rem;color:transparent}
+  .s[aria-pressed="true"] .tick{background:var(--brass);border-color:var(--brass);color:#1b1408}
+
+  /* booking */
+  .book{margin-top:26px;background:linear-gradient(180deg,#171a1d,#111315);border:1px solid var(--line);
+    border-radius:22px;padding:20px 16px}
+  .book h3{margin:0 0 4px;font-size:1.12rem;font-weight:800}
+  .book .sub{margin:0 0 16px;color:var(--muted);font-size:.83rem}
+  .lbl{font-size:.74rem;font-weight:800;letter-spacing:.12em;color:var(--brass-2);margin:16px 0 8px}
+  .lbl:first-of-type{margin-top:0}
+  .days{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}
+  .days::-webkit-scrollbar{display:none}
+  .day{flex:0 0 auto;background:var(--panel-2);border:1px solid var(--line);border-radius:12px;
+    padding:.5rem .8rem;text-align:center;cursor:pointer;font-family:inherit;color:var(--ink);min-width:66px}
+  .day b{display:block;font-size:.82rem;font-weight:700}
+  .day span{font-size:.68rem;color:var(--muted)}
+  .day[aria-pressed="true"]{background:var(--brass);color:#1b1408;border-color:var(--brass)}
+  .day[aria-pressed="true"] span{color:#4a380f}
+  .slots{display:grid;grid-template-columns:repeat(4,1fr);gap:7px}
+  .slot{background:var(--panel-2);border:1px solid var(--line);border-radius:9px;padding:.45rem 0;
+    font-family:inherit;font-size:.78rem;color:var(--ink);cursor:pointer;font-weight:500}
+  .slot[aria-pressed="true"]{background:#22303a;border-color:#4d7f9e;color:#d9ecf7;font-weight:700}
+  .slot:disabled{opacity:.32;text-decoration:line-through;cursor:not-allowed}
+  .summary{margin:18px 0 12px;padding:12px 14px;border-radius:12px;background:rgba(211,164,74,.09);
+    border:1px dashed rgba(211,164,74,.4);font-size:.86rem;color:#ecdfc6;min-height:52px;display:flex;align-items:center}
+  .summary b{color:#fff}
+  .note{margin:10px 0 0;font-size:.72rem;color:var(--muted);text-align:center}
+
+  /* gallery */
+  .gal{display:flex;gap:10px;overflow-x:auto;padding:2px 0 8px;scrollbar-width:none;scroll-snap-type:x mandatory}
+  .gal::-webkit-scrollbar{display:none}
+  .gal figure{flex:0 0 78%;margin:0;scroll-snap-align:start;border-radius:16px;overflow:hidden;
+    border:1px solid var(--line);position:relative}
+  .gal img{width:100%;height:250px;object-fit:cover}
+  .gal figcaption{position:absolute;inset-inline:0;bottom:0;padding:22px 12px 10px;font-size:.76rem;
+    color:#e7e0d4;background:linear-gradient(180deg,transparent,rgba(8,9,10,.9))}
+
+  footer{margin-top:40px;border-top:1px solid var(--line);padding:26px 0 24px;background:#0a0b0c}
+  footer .cols{display:grid;gap:18px}
+  footer b{font-size:.98rem}
+  footer .mut{color:var(--muted);font-size:.83rem;line-height:1.9}
+  footer a.link{color:var(--brass-2);font-weight:700}
+  .foot-bot{margin-top:20px;padding-top:14px;border-top:1px solid var(--line);display:flex;
+    justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:.72rem;color:#7d7871}
+  .demo{background:rgba(255,255,255,.07);border-radius:999px;padding:.15rem .6rem;font-weight:700}
+
+  .mobile-cta{position:fixed;inset-inline:0;bottom:0;z-index:45;padding:10px 14px calc(10px + env(safe-area-inset-bottom));
+    background:linear-gradient(180deg,rgba(12,13,14,0),rgba(12,13,14,.96) 45%);display:block}
+  .mobile-cta .btn{width:100%}
+  body{padding-bottom:74px}
+
+  @media (min-width:760px){
+    .svc{grid-template-columns:1fr 1fr}
+    .book{padding:26px 26px 22px}
+    .slots{grid-template-columns:repeat(6,1fr)}
+    .gal figure{flex:0 0 42%}
+    .gal img{height:300px}
+    footer .cols{grid-template-columns:1.3fr 1fr 1fr}
+    .mobile-cta{display:none}
+    body{padding-bottom:0}
+    .hero .in{padding-bottom:48px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <div class="brand">
+      <div class="mark">ش</div>
+      <div><b>كوافير الشرق</b><span>BARBER SHOP</span></div>
+    </div>
+    <a class="btn btn-line" href="#book">احجز</a>
+  </div>
+</header>
+
+<section class="hero">
+  <img src="img/hero.webp" alt="حلاق بيجهّز كرسيه في الكوافير" width="1500" height="2250" fetchpriority="high">
+  <div class="veil"></div>
+  <div class="in">
+    <div class="kick">من 2014</div>
+    <h1>الحلاقة مش سريعة.<br>بتتعمل صح.</h1>
+    <p>ميعاد محجوز ليك لوحدك، ماكينة معقّمة، ومقص شغال على أصوله.</p>
+    <div class="cta-row">
+      <a class="btn btn-brass" href="#book">احجز ميعادك</a>
+      <span class="open-pill"><span class="dot"></span> مفتوح الآن · لحد 10 م</span>
+    </div>
+  </div>
+</section>
+
+<div class="strip">
+  <div><small>المواعيد</small><b>يومياً 12 م – 10 م</b></div>
+  <div><small>المكان</small><b>شارع السوق، المنصورة</b></div>
+</div>
+
+<main class="wrap">
+  <section class="sec">
+    <div class="sec-h">
+      <h2>الخدمات والأسعار</h2>
+      <p>اختار الخدمة، والسعر ظاهر قبل ما تحجز.</p>
+    </div>
+    <div class="svc" id="svc">
+      <button class="s" data-name="قص شعر" data-price="80" data-dur="30" aria-pressed="true">
+        <span class="tick">✓</span><span class="nm"><b>قص شعر</b><span>30 دقيقة</span></span><span class="pr">80 ج.م</span>
+      </button>
+      <button class="s" data-name="تحديد لحية" data-price="40" data-dur="15" aria-pressed="false">
+        <span class="tick">✓</span><span class="nm"><b>تحديد لحية</b><span>15 دقيقة</span></span><span class="pr">40 ج.م</span>
+      </button>
+      <button class="s" data-name="قص + لحية" data-price="110" data-dur="45" aria-pressed="false">
+        <span class="tick">✓</span><span class="nm"><b>قص + لحية</b><span>45 دقيقة</span></span><span class="pr">110 ج.م</span>
+      </button>
+      <button class="s" data-name="تنظيف بشرة" data-price="90" data-dur="25" aria-pressed="false">
+        <span class="tick">✓</span><span class="nm"><b>تنظيف بشرة</b><span>25 دقيقة</span></span><span class="pr">90 ج.م</span>
+      </button>
+      <button class="s" data-name="صبغة شعر" data-price="150" data-dur="60" aria-pressed="false">
+        <span class="tick">✓</span><span class="nm"><b>صبغة شعر</b><span>60 دقيقة</span></span><span class="pr">150 ج.م</span>
+      </button>
+      <button class="s" data-name="حلاقة أطفال" data-price="60" data-dur="25" aria-pressed="false">
+        <span class="tick">✓</span><span class="nm"><b>حلاقة أطفال</b><span>25 دقيقة</span></span><span class="pr">60 ج.م</span>
+      </button>
+    </div>
+  </section>
+
+  <section class="book" id="book">
+    <h3>احجز في 10 ثواني</h3>
+    <p class="sub">اختار الخدمة واليوم والميعاد، وهنبعتلك التأكيد على واتساب.</p>
+
+    <div class="lbl">1 · اليوم</div>
+    <div class="days" id="days"></div>
+
+    <div class="lbl">2 · الميعاد</div>
+    <div class="slots" id="slots"></div>
+
+    <div class="summary" id="summary">اختار يوم وميعاد</div>
+    <a class="btn btn-wa" id="confirm" href="#">
+      <svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.4 1.3 4.9L2 22l5.3-1.3c1.4.8 3 1.2 4.7 1.2 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3.1.8.8-3-.2-.3C4.2 15 3.8 13.5 3.8 12 3.8 7.5 7.5 3.8 12 3.8S20.2 7.5 20.2 12 16.5 20.2 12 20.2z"/><path d="M17.5 14.4c-.3-.2-1.7-.8-2-.9-.3-.1-.5-.2-.7.1-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.5-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.2-.7-1.6-.9-2.2-.2-.5-.4-.5-.6-.5h-.5c-.2 0-.5.1-.7.4-.3.3-1 .9-1 2.3 0 1.4 1 2.7 1.1 2.9.1.2 1.9 3 4.7 4.1 2.3.9 2.8.8 3.3.7.5-.1 1.6-.7 1.8-1.3.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3z"/></svg>
+      أكّد الحجز على واتساب
+    </a>
+    <p class="note">الحجز مؤكد لما ترد عليك رسالة التأكيد. الإلغاء مجاني قبل الموعد بساعتين.</p>
+  </section>
+
+  <section class="sec">
+    <div class="sec-h">
+      <h2>شغل من الكرسي</h2>
+      <p>اسحب وشوف.</p>
+    </div>
+    <div class="gal">
+      <figure><img src="img/g1.webp" alt="تحديد لحية بماكينة" width="800" height="530" loading="lazy"><figcaption>تحديد لحية</figcaption></figure>
+      <figure><img src="img/g2.webp" alt="قص شعر فيد بماكينة" width="800" height="684" loading="lazy"><figcaption>قص فيد</figcaption></figure>
+      <figure><img src="img/g3.webp" alt="كرسي حلاقة جلد أسود" width="800" height="1200" loading="lazy"><figcaption>الكرسي</figcaption></figure>
+      <figure><img src="img/g4.webp" alt="داخل الكوافير" width="800" height="1066" loading="lazy"><figcaption>المكان</figcaption></figure>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <b>كوافير الشرق</b>
+        <div class="mut">شارع السوق، المنصورة<br>يومياً 12 م – 10 م<br>الجمعة بعد الصلاة</div>
+      </div>
+      <div>
+        <b>للتواصل</b>
+        <div class="mut">واتساب: <a class="link" href="#" data-wa="أهلاً، عايز أحجز ميعاد في كوافير الشرق">010 0000 0000</a></div>
+      </div>
+      <div>
+        <b>ملاحظة</b>
+        <div class="mut">بنستقبل بلطو واتساب في نفس اليوم لو فيه ميعاد فاضي.</div>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <span>© 2026 كوافير الشرق</span>
+      <span class="demo">نموذج توضيحي</span>
+    </div>
+  </div>
+</footer>
+
+<div class="mobile-cta"><a class="btn btn-brass" href="#book">احجز ميعادك دلوقتي</a></div>
+
+<script>
+  const WA = '201000000000';
+  const slotsAll = ['12:00 م','12:30 م','1:00 م','1:30 م','2:00 م','2:30 م','3:00 م','3:30 م',
+                    '4:00 م','4:30 م','5:00 م','5:30 م','6:00 م','6:30 م','7:00 م','7:30 م',
+                    '8:00 م','8:30 م','9:00 م','9:30 م'];
+
+  let service = {name:'قص شعر', price:'80', dur:'30'};
+  let day = null, slot = null;
+
+  // days: next 7 days
+  const daysBox = document.getElementById('days');
+  const wd = new Intl.DateTimeFormat('ar-EG', {weekday:'long'});
+  const dm = new Intl.DateTimeFormat('ar-EG', {day:'numeric', month:'long'});
+  const today = new Date();
+  for (let i = 0; i < 7; i++) {
+    const d = new Date(today.getFullYear(), today.getMonth(), today.getDate() + i);
+    const b = document.createElement('button');
+    b.className = 'day';
+    b.type = 'button';
+    b.setAttribute('aria-pressed', i === 0 ? 'true' : 'false');
+    b.dataset.label = wd.format(d) + ' ' + dm.format(d);
+    b.innerHTML = '<b>' + (i === 0 ? 'النهاردة' : i === 1 ? 'بكرة' : wd.format(d)) + '</b><span>' + dm.format(d) + '</span>';
+    b.addEventListener('click', () => {
+      daysBox.querySelectorAll('.day').forEach(x => x.setAttribute('aria-pressed','false'));
+      b.setAttribute('aria-pressed','true');
+      day = b.dataset.label;
+      buildSlots();
+      paint();
+    });
+    daysBox.appendChild(b);
+    if (i === 0) day = b.dataset.label;
+  }
+
+  // slots (deterministic "busy" pattern per day index so it looks real but stable)
+  const slotsBox = document.getElementById('slots');
+  function buildSlots(){
+    slotsBox.innerHTML = '';
+    slot = null;
+    const seed = [...day].reduce((a,c)=>a + c.charCodeAt(0), 0);
+    slotsAll.forEach((t, i) => {
+      const busy = ((seed + i * 7) % 5 === 0);
+      const b = document.createElement('button');
+      b.className = 'slot';
+      b.type = 'button';
+      b.textContent = t;
+      b.disabled = busy;
+      b.setAttribute('aria-pressed','false');
+      b.addEventListener('click', () => {
+        slotsBox.querySelectorAll('.slot').forEach(x => x.setAttribute('aria-pressed','false'));
+        b.setAttribute('aria-pressed','true');
+        slot = t;
+        paint();
+      });
+      slotsBox.appendChild(b);
+    });
+  }
+  buildSlots();
+
+  // services
+  document.querySelectorAll('#svc .s').forEach(s => s.addEventListener('click', () => {
+    document.querySelectorAll('#svc .s').forEach(x => x.setAttribute('aria-pressed','false'));
+    s.setAttribute('aria-pressed','true');
+    service = {name: s.dataset.name, price: s.dataset.price, dur: s.dataset.dur};
+    paint();
+  }));
+
+  const sum = document.getElementById('summary');
+  const conf = document.getElementById('confirm');
+
+  function paint(){
+    if (day && slot) {
+      sum.innerHTML = '<b>' + service.name + '</b> · ' + day + ' · <b>' + slot + '</b> · ' + service.price + ' ج.م';
+      const msg = 'أهلاً، عايز أحجز في كوافير الشرق:\nالخدمة: ' + service.name +
+                  ' (' + service.price + ' ج.م)\nاليوم: ' + day + '\nالميعاد: ' + slot + '\nالاسم: ';
+      conf.href = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(msg);
+      conf.target = '_blank';
+    } else {
+      sum.textContent = day ? 'اختار الميعاد' : 'اختار يوم وميعاد';
+      conf.removeAttribute('href');
+    }
+  }
+  paint();
+
+  document.querySelectorAll('[data-wa]').forEach(el => {
+    el.href = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(el.dataset.wa);
+    el.target = '_blank';
+  });
+</script>
+</body>
+</html>

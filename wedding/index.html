@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>دعوة زفاف يوسف & سارة</title>
+<meta name="description" content="دعوة زفاف يوسف وسارة — الجمعة 11 يونيو 2027، قاعة الياسمين، المنصورة. التفاصيل واللوكيشن وتأكيد الحضور.">
+<meta name="theme-color" content="#f6f1e7">
+<meta property="og:title" content="دعوة زفاف يوسف & سارة">
+<meta property="og:description" content="الجمعة 11 يونيو 2027 · قاعة الياسمين، المنصورة.">
+<meta property="og:image" content="img/hero.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#f6f1e7; --cream-2:#efe7d8; --card:#fffdf8; --ink:#2a2721; --muted:#7e766a;
+    --gold:#b3924f; --gold-2:#d9bd82; --green:#22483a; --line:rgba(42,39,33,.13);
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--cream);color:var(--ink);
+    font-family:"Tajawal",system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;line-height:1.8}
+  img{display:block;max-width:100%}
+  a{color:inherit;text-decoration:none}
+  .serif{font-family:"Amiri",Georgia,serif}
+  .wrap{width:100%;max-width:980px;margin:0 auto;padding:0 20px}
+
+  /* hero */
+  .hero{position:relative;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;
+    overflow:hidden;background:#1b1a17}
+  .hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+  .hero .veil{position:absolute;inset:0;background:
+    linear-gradient(180deg,rgba(20,19,16,.55) 0%,rgba(20,19,16,.12) 32%,rgba(20,19,16,.62) 68%,rgba(20,19,16,.94) 100%)}
+  .hero .in{position:relative;text-align:center;color:#f8f3e8;padding:0 20px 44px;width:100%;max-width:980px;margin:0 auto}
+  .bism{font-family:"Amiri",serif;font-size:.95rem;color:#e7d8b6;opacity:.95;letter-spacing:.02em}
+  .kicker{margin-top:14px;font-size:.68rem;letter-spacing:.42em;font-weight:700;color:#e2cf9f}
+  .names{font-family:"Amiri",serif;font-size:clamp(2.6rem,13vw,5rem);line-height:1.25;margin:.2rem 0 .3rem;font-weight:700}
+  .names .amp{color:var(--gold-2);font-size:.55em;vertical-align:.18em;margin:0 .28em;font-style:italic}
+  .rule{display:flex;align-items:center;justify-content:center;gap:10px;margin:.5rem auto 1rem;max-width:230px}
+  .rule::before,.rule::after{content:'';height:1px;flex:1;background:linear-gradient(90deg,transparent,rgba(226,207,159,.85),transparent)}
+  .rule span{color:var(--gold-2);font-size:.8rem}
+  .date-line{font-size:.95rem;color:#f0e8d8;letter-spacing:.03em}
+  .date-line b{font-weight:700}
+  .scroll-hint{margin-top:18px;font-size:.72rem;color:#c9bda8;letter-spacing:.16em}
+
+  /* countdown */
+  .cd-sec{background:var(--cream);padding:34px 0 6px;text-align:center}
+  .cd-sec h2{font-family:"Amiri",serif;font-size:1.35rem;margin:0 0 4px;font-weight:700}
+  .cd-sec p{margin:0 0 18px;color:var(--muted);font-size:.85rem}
+  .cd{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;max-width:520px;margin:0 auto}
+  .cd div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 4px 8px}
+  .cd b{display:block;font-size:1.5rem;font-weight:700;color:var(--green);line-height:1.2;
+    font-variant-numeric:tabular-nums}
+  .cd span{font-size:.68rem;color:var(--muted)}
+
+  /* details */
+  .sec{padding:34px 0 0}
+  .sec-h{text-align:center;margin-bottom:18px}
+  .sec-h h2{font-family:"Amiri",serif;font-size:1.5rem;margin:0;font-weight:700}
+  .sec-h p{margin:4px 0 0;color:var(--muted);font-size:.84rem}
+  .cards{display:grid;gap:10px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:15px 16px;
+    display:flex;gap:13px;align-items:flex-start}
+  .card i{flex:0 0 auto;width:34px;height:34px;border-radius:10px;background:rgba(179,146,79,.14);
+    color:var(--gold);display:grid;place-items:center;font-style:normal;font-size:1rem}
+  .card b{display:block;font-size:.9rem;font-weight:700}
+  .card span{font-size:.82rem;color:var(--muted);line-height:1.7}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.45rem;border-radius:999px;
+    font-family:inherit;font-weight:700;cursor:pointer;border:1px solid transparent}
+  .btn:active{transform:scale(.98)}
+  .btn-green{background:var(--green);color:#f7f2e6;padding:.85rem 1.6rem;font-size:.93rem}
+  .btn-out{border-color:rgba(34,72,58,.35);color:var(--green);padding:.72rem 1.25rem;font-size:.86rem;background:transparent}
+  .loc{margin-top:10px;display:flex;gap:8px;flex-wrap:wrap}
+  .ico{width:16px;height:16px}
+
+  /* program */
+  .prog{list-style:none;margin:0;padding:0;position:relative}
+  .prog::before{content:'';position:absolute;inset-inline-start:15px;top:8px;bottom:8px;width:1px;background:var(--line)}
+  .prog li{position:relative;padding:0 0 16px 0;padding-inline-start:44px}
+  .prog li::before{content:'';position:absolute;inset-inline-start:11px;top:9px;width:9px;height:9px;
+    border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px var(--cream)}
+  .prog b{display:block;font-size:.9rem}
+  .prog span{font-size:.8rem;color:var(--muted)}
+  .prog time{font-weight:700;color:var(--green);font-size:.85rem}
+
+  /* gallery */
+  .gal{display:flex;gap:10px;overflow-x:auto;padding:2px 0 6px;scrollbar-width:none;scroll-snap-type:x mandatory}
+  .gal::-webkit-scrollbar{display:none}
+  .gal figure{flex:0 0 70%;margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);scroll-snap-align:start}
+  .gal img{width:100%;height:230px;object-fit:cover}
+
+  /* rsvp */
+  .rsvp{margin:34px 0 0;background:linear-gradient(180deg,#fffdf8,#f3ecdd);border:1px solid rgba(179,146,79,.35);
+    border-radius:22px;padding:24px 18px;text-align:center}
+  .rsvp h3{font-family:"Amiri",serif;font-size:1.35rem;margin:0 0 6px;font-weight:700}
+  .rsvp p{margin:0 0 16px;color:var(--muted);font-size:.86rem}
+  .rsvp .btn-green{width:100%;max-width:330px;margin:0 auto;display:flex}
+  .rsvp small{display:block;margin-top:10px;color:var(--muted);font-size:.72rem}
+
+  footer{margin-top:34px;background:var(--green);color:#eee7d6;padding:26px 0 22px;text-align:center}
+  footer .serif{font-size:1.2rem;margin-bottom:4px}
+  footer p{margin:0;font-size:.8rem;color:#c6cdbf}
+  .foot-bot{margin-top:16px;padding-top:12px;border-top:1px solid rgba(238,231,214,.16);
+    display:flex;justify-content:center;gap:10px;align-items:center;font-size:.7rem;color:#a9b3a4;flex-wrap:wrap}
+  .demo{background:rgba(255,255,255,.1);border-radius:999px;padding:.15rem .6rem;font-weight:700}
+
+  @media (min-width:720px){
+    .cards{grid-template-columns:1fr 1fr}
+    .gal figure{flex:0 0 33%}
+    .gal img{height:280px}
+    .hero .in{padding-bottom:60px}
+    .rsvp{padding:32px}
+    .rsvp .btn-green{width:auto}
+  }
+</style>
+</head>
+<body>
+
+<section class="hero">
+  <img src="img/hero.webp" alt="العروسان في يوم الفرح" width="1500" height="2250" fetchpriority="high">
+  <div class="veil"></div>
+  <div class="in">
+    <div class="bism">بسم الله الرحمن الرحيم</div>
+    <div class="kicker">دعوة زفاف</div>
+    <div class="names serif">يوسف<span class="amp">&amp;</span>سارة</div>
+    <div class="rule"><span>❖</span></div>
+    <div class="date-line"><b>الجمعة ١١ يونيو ٢٠٢٧</b> · قاعة الياسمين، المنصورة</div>
+    <div class="scroll-hint">التفاصيل تحت</div>
+  </div>
+</section>
+
+<section class="cd-sec">
+  <h2>باقي على الفرح</h2>
+  <p>كل يوم بيقرّبنا لحاجة بنستناها</p>
+  <div class="cd" id="cd" aria-live="polite">
+    <div><b id="d">—</b><span>يوم</span></div>
+    <div><b id="h">—</b><span>ساعة</span></div>
+    <div><b id="m">—</b><span>دقيقة</span></div>
+    <div><b id="s">—</b><span>ثانية</span></div>
+  </div>
+</section>
+
+<main class="wrap">
+  <section class="sec">
+    <div class="sec-h">
+      <h2>التفاصيل</h2>
+      <p>نستقبلكم من 8 مساءً</p>
+    </div>
+    <div class="cards">
+      <div class="card">
+        <i>◷</i>
+        <div><b>الموعد</b><span>الجمعة ١١ يونيو ٢٠٢٧<br>الاستقبال ٨:٠٠ م · العشاء ١٠:٣٠ م</span></div>
+      </div>
+      <div class="card">
+        <i>◈</i>
+        <div><b>المكان</b><span>قاعة الياسمين — طريق المنصورة الزراعي<br>أمام بوابة النادي، المنصورة</span></div>
+      </div>
+    </div>
+    <div class="loc">
+      <a class="btn btn-out" id="maps" href="#">
+        <svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5.5z"/></svg>
+        افتح اللوكيشن
+      </a>
+      <a class="btn btn-out" id="cal" href="#">
+        <svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 2v2H5a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-2V2h-2v2H9V2H7zm12 8v9H5v-9h14z"/></svg>
+        ضيفه في التقويم
+      </a>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="sec-h">
+      <h2>ترتيب الليلة</h2>
+    </div>
+    <ol class="prog">
+      <li><time>8:00 م</time><b>استقبال</b><span>قهوة ومشروبات ترحيب في الفناء.</span></li>
+      <li><time>9:00 م</time><b>الزفة</b><span>دخول العروسين، والصور مع الأهل.</span></li>
+      <li><time>10:30 م</time><b>العشاء</b><span>بوفيه مفتوح، وحلويات بعدها.</span></li>
+      <li><time>12:00 ص</time><b>السلام</b><span>تمنياتكم بالسلامة.</span></li>
+    </ol>
+  </section>
+
+  <section class="sec">
+    <div class="sec-h">
+      <h2>لحظات</h2>
+    </div>
+    <div class="gal">
+      <figure><img src="img/g1.webp" alt="بوكيه العروسة" width="700" height="1050" loading="lazy"></figure>
+      <figure><img src="img/g2.webp" alt="دبل الزفاف على البوكيه" width="700" height="467" loading="lazy"></figure>
+      <figure><img src="img/g3.webp" alt="تجهيز طاولات الاستقبال" width="700" height="467" loading="lazy"></figure>
+      <figure><img src="img/venue.webp" alt="قاعة الفرح من بره" width="1100" height="1650" loading="lazy"></figure>
+    </div>
+  </section>
+
+  <section class="rsvp">
+    <h3>تأكيد الحضور</h3>
+    <p>اضغط وابعت اسمك وعدد الأفراد — عشان نحجز مقعدك.</p>
+    <a class="btn btn-green" id="rsvp" href="#">
+      <svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.4 1.3 4.9L2 22l5.3-1.3c1.4.8 3 1.2 4.7 1.2 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3.1.8.8-3-.2-.3C4.2 15 3.8 13.5 3.8 12 3.8 7.5 7.5 3.8 12 3.8S20.2 7.5 20.2 12 16.5 20.2 12 20.2z"/><path d="M17.5 14.4c-.3-.2-1.7-.8-2-.9-.3-.1-.5-.2-.7.1-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.5-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.2-.7-1.6-.9-2.2-.2-.5-.4-.5-.6-.5h-.5c-.2 0-.5.1-.7.4-.3.3-1 .9-1 2.3 0 1.4 1 2.7 1.1 2.9.1.2 1.9 3 4.7 4.1 2.3.9 2.8.8 3.3.7.5-.1 1.6-.7 1.8-1.3.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3z"/></svg>
+      أكّد الحضور على واتساب
+    </a>
+    <small>من فضلك أكّد قبل ١ يونيو ٢٠٢٧</small>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="serif">يوسف &amp; سارة</div>
+    <p>وجودكم هو أحلى هدية — بانتظاركم.</p>
+    <div class="foot-bot">
+      <span>١١ يونيو ٢٠٢٧ · المنصورة</span>
+      <span class="demo">نموذج توضيحي</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const WA = '201000000000';
+  const target = new Date(2027, 5, 11, 20, 0, 0); // 11 June 2027, 8:00 PM local
+
+  const dEl = document.getElementById('d'), hEl = document.getElementById('h'),
+        mEl = document.getElementById('m'), sEl = document.getElementById('s');
+
+  function pad(n){ return String(n).padStart(2, '0'); }
+
+  function tick(){
+    const diff = target - new Date();
+    if (diff <= 0) {
+      dEl.textContent = hEl.textContent = mEl.textContent = sEl.textContent = '0';
+      return;
+    }
+    const s = Math.floor(diff / 1000);
+    dEl.textContent = Math.floor(s / 86400);
+    hEl.textContent = pad(Math.floor(s % 86400 / 3600));
+    mEl.textContent = pad(Math.floor(s % 3600 / 60));
+    sEl.textContent = pad(s % 60);
+  }
+  tick();
+  setInterval(tick, 1000);
+
+  // maps + calendar
+  const place = 'قاعة الياسمين، المنصورة';
+  document.getElementById('maps').href = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(place);
+  document.getElementById('maps').target = '_blank';
+
+  const start = '20270611T200000';
+  const end = '20270612T000000';
+  document.getElementById('cal').href = 'https://calendar.google.com/calendar/render?action=TEMPLATE' +
+    '&text=' + encodeURIComponent('زفاف يوسف وسارة') +
+    '&dates=' + start + '/' + end +
+    '&location=' + encodeURIComponent(place) +
+    '&details=' + encodeURIComponent('قاعة الياسمين — الاستقبال 8:00 م');
+  document.getElementById('cal').target = '_blank';
+
+  const msg = 'أهلاً، بأكد حضوري لفرح يوسف وسارة يوم 11 يونيو 2027.\nالاسم: \nعدد الأفراد: ';
+  const rsvp = document.getElementById('rsvp');
+  rsvp.href = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(msg);
+  rsvp.target = '_blank';
+</script>
+</body>
+</html>
